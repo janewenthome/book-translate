@@ -1,0 +1,30 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Mac files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Book / Document files
+*.epub
+*.pdf
+*.mobi
+*.azw3
+*.pdf
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3

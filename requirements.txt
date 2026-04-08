@@ -1,0 +1,6 @@
+ebooklib
+beautifulsoup4
+google-genai
+python-dotenv
+tqdm
+lxml
